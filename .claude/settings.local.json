@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls ~/Downloads/ | grep -i \"book\\\\|snap\\\\|thumb\" 2>/dev/null || ls ~/Downloads/ | head -30)",
+      "Read(//Users/katherinenatalia/Downloads/**)",
+      "Bash(cp '~/Downloads/src:assets:booksnap-thumbnail.png' /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/src/assets/booksnap-thumbnail.png)",
+      "Bash(cp '~/Downloads/gws-thumbnail..png' /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/src/assets/gws-thumbnail.png)",
+      "Bash(cp '~/Downloads/kimee-thumbnail..png' /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/src/assets/kimee-thumbnail.png)",
+      "Bash(cp '~/Downloads/lulla-thumbnail..png' /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/src/assets/lulladream-thumbnail.png)",
+      "Bash(cp '~/Downloads/se-thumbnail..png' /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/src/assets/speakeasy-thumbnail.png)",
+      "Bash(cp '~/Downloads/bs-thumbnail.png' /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/src/assets/booksnap-thumbnail.png)",
+      "Bash(cp '~/Downloads/gws-thumbnail.png' /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/src/assets/gws-thumbnail.png)",
+      "Bash(cp '~/Downloads/kimee-thumbnail.png' /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/src/assets/kimee-thumbnail.png)",
+      "Bash(cp '~/Downloads/lulla-thumbnail.png' /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/src/assets/lulladream-thumbnail.png)",
+      "Bash(cp '~/Downloads/se-thumbnail.png' /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/src/assets/speakeasy-thumbnail.png)",
+      "Bash(mkdir -p /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/public && cp ~/Downloads/CV\\\\&Portfolio_KatherineNatalia.pdf /Users/katherinenatalia/Downloads/kath/katherine-s-2026-portfolio-main/public/portfolio.pdf && echo \"copied\")",
+      "Bash(sed -i '' 's/<span>🔑<\\\\/span> Insight 01/Insight #1/g' src/components/case-studies/*.tsx)",
+      "Bash(sed -i '' 's/<span>🔑<\\\\/span> Insight 02/Insight #2/g' src/components/case-studies/*.tsx)",
+      "Bash(sed -i '' 's/<span>🔑<\\\\/span> Insight 03/Insight #3/g' src/components/case-studies/*.tsx)",
+      "Bash(sed -i '' 's/<span>🔑<\\\\/span> Insight 04/Insight #4/g' src/components/case-studies/*.tsx)"
+    ],
+    "additionalDirectories": [
+      "/Users/katherinenatalia/Downloads"
+    ]
+  }
+}
