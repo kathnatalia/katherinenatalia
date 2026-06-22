@@ -1,6 +1,7 @@
 import { Outlet, Link, createRootRoute, HeadContent, Scripts } from "@tanstack/react-router";
 
 import appCss from "../styles.css?url";
+import faviconUrl from "../assets/favico.png?url";
 
 function NotFoundComponent() {
   return (
@@ -39,6 +40,11 @@ export const Route = createRootRoute({
       { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
+      {
+        rel: "icon",
+        type: "image/png",
+        href: faviconUrl,
+      },
       {
         rel: "stylesheet",
         href: appCss,
