@@ -247,7 +247,7 @@ function Hero() {
       />
       <motion.div
         style={{ y, opacity }}
-        className="relative z-10 mx-auto flex min-h-[clamp(240px,36vw,560px)] max-w-[1000px] flex-col items-center justify-center text-center"
+        className="relative z-10 mx-auto flex min-h-[62vh] max-w-[1000px] flex-col items-center justify-center text-center sm:min-h-[clamp(240px,36vw,560px)]"
       >
         {/* text — centered hero */}
         <div className="flex flex-col items-center">
