@@ -1,6 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Desktop } from "@/components/desktop/Desktop";
-import { PageTransition } from "@/components/PageTransition";
+import { Landing } from "@/components/home/Landing";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -9,12 +8,12 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Portfolio of Katherine Natalia, product designer crafting AI, EdTech, and HealthTech experiences. Explore her work as folders on a macOS desktop.",
+          "Katherine Natalia pairs a designer's eye with a product mind — research-led work across AI, EdTech, and HealthTech. Explore selected case studies.",
       },
-      { property: "og:title", content: "Katherine Natalia — Product Designer" },
+      { property: "og:title", content: "Katherine Natalia — Product Designer & PM" },
       {
         property: "og:description",
-        content: "An interactive macOS desktop portfolio. Open the folders to explore case studies.",
+        content: "Research-led product design across AI, EdTech, and HealthTech. Selected work and case studies.",
       },
     ],
   }),
@@ -22,9 +21,5 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
-  return (
-    <PageTransition>
-      <Desktop />
-    </PageTransition>
-  );
+  return <Landing />;
 }

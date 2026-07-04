@@ -30,14 +30,13 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Katherine Natalia — Product Designer & PM" },
+      { name: "description", content: "Research-led product design across AI, EdTech, and HealthTech." },
+      { name: "author", content: "Katherine Natalia" },
+      { property: "og:title", content: "Katherine Natalia — Product Designer & PM" },
+      { property: "og:description", content: "Research-led product design across AI, EdTech, and HealthTech." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {

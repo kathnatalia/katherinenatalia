@@ -1,9 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Briefcase, GraduationCap, Users } from "lucide-react";
-import { MenuBar } from "@/components/desktop/MenuBar";
-import { NavBar } from "@/components/desktop/NavBar";
+import { SubNav } from "@/components/home/SubNav";
 import { PageTransition } from "@/components/PageTransition";
-import { EtheralShadow } from "@/components/ui/etheral-shadow";
 
 export const Route = createFileRoute("/work-experience")({
   head: () => ({
@@ -168,12 +166,8 @@ function Section({
 
 function WorkExperienceRoute() {
   return (
-    <div className="desktop-bg min-h-screen font-system relative">
-      <div className="pointer-events-none absolute inset-0 z-0" aria-hidden>
-        <EtheralShadow color="rgba(80, 130, 220, 0.55)" animation={{ scale: 100, speed: 90 }} noise={{ opacity: 0.1, scale: 1.2 }} sizing="fill" style={{ width: '100%', height: '100%' }} />
-      </div>
-      <MenuBar />
-      <NavBar />
+    <div className="paper-bg grain min-h-screen font-system relative pt-12">
+      <SubNav />
       <PageTransition>
         <section className="px-10 pb-10 pt-20">
           <div className="mx-auto max-w-3xl text-center">
